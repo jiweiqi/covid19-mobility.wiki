@@ -1,5 +1,3 @@
-Welcome to the covid19-mobility wiki!
-
 # Oil Demand and Sale Data Source
 
 ## USA
